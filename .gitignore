@@ -1,0 +1,8 @@
+/vendor/
+/.build
+/.idea
+/.venv
+/.env.*
+/.envrc.*
+/auth.json
+
