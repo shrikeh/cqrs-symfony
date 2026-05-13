@@ -1,0 +1,6 @@
+---
+encode:
+  path: /hello
+  controller: Api\Http\Action\HelloWorld
+  methods:
+    - GET

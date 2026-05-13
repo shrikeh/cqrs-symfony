@@ -6,6 +6,7 @@ namespace Shrikeh\SymfonyCqrs\Bus;
 
 
 use Shrikeh\Cqrs\Bus\CommandBus;
+use Shrikeh\Cqrs\Bus\CommandBus\Attribute\AsCommandBus;
 use Shrikeh\Cqrs\Bus\Exception\MessageBusException;
 use Shrikeh\Cqrs\Message\Command;
 use Shrikeh\Cqrs\Message\Result;
@@ -16,6 +17,7 @@ use Shrikeh\SymfonyCqrs\Bus\Traits\ResultAssertion;
 use Symfony\Component\Messenger\HandleTrait;
 use Symfony\Component\Messenger\MessageBusInterface;
 
+#[AsCommandBus]
 final class SymfonyCommandBus implements CommandBus
 {
     use HandleTrait;

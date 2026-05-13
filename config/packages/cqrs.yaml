@@ -1,0 +1,15 @@
+---
+# CQRS Configuration
+
+shrikeh_cqrs:
+  buses:
+    query:
+      enabled: true
+      service:
+        name: shrikeh.cqrs.query
+        class: Shrikeh\SymfonyCqrs\Bus\SymfonyQueryBus
+    command:
+      enabled: true
+      service:
+        name: shrikeh.cqrs.command
+        class: Shrikeh\SymfonyCqrs\Bus\SymfonyCommandBus

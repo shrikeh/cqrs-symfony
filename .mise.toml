@@ -12,6 +12,10 @@ _.file = [
 [tools]
 node = "lts"
 prettier = "latest"
+"asdf:mise-plugins/asdf-php" = "latest"
+
+[tool_alias]
+php = "asdf:mise-plugins/asdf-php"
 
 [tasks.prettier]
 run = "prettier --write ."

@@ -1,6 +1,7 @@
 /vendor/
 /.build
 /.idea
+/.mise
 /.venv
 /.env.*
 /.envrc.*

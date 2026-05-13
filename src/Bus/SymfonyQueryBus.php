@@ -6,6 +6,7 @@ namespace Shrikeh\SymfonyCqrs\Bus;
 
 use Shrikeh\Cqrs\Bus\Exception\MessageBusException;
 use Shrikeh\Cqrs\Bus\QueryBus;
+use Shrikeh\Cqrs\Bus\QueryBus\Attribute\AsQueryBus;
 use Shrikeh\Cqrs\Message\Query;
 use Shrikeh\Cqrs\Message\Result;
 use Shrikeh\SymfonyCqrs\Bus\Exception\SymfonyMessageBusError;
@@ -15,6 +16,7 @@ use Symfony\Component\Messenger\Exception\ExceptionInterface as SymfonyMessageBu
 use Symfony\Component\Messenger\HandleTrait;
 use Symfony\Component\Messenger\MessageBusInterface;
 
+#[AsQueryBus]
 final class SymfonyQueryBus implements QueryBus
 {
     use HandleTrait;
