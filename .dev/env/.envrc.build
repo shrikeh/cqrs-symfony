@@ -16,6 +16,6 @@ if command -v brew >/dev/null 2>&1; then
   path_add PKG_CONFIG_PATH "$(brew --prefix unixodbc)/lib/pkgconfig"
   path_add PKG_CONFIG_PATH "$(brew --prefix webp)/lib/pkgconfig"
 
-  export PHP_CONFIGURE_OPTIONS="--with-yaml=$(brew --prefix libyaml) --with-openssl=$(brew --prefix openssl) --with-iconv=$(brew --prefix libiconv)"
+  export PHP_CONFIGURE_OPTIONS="--with-config-file-path=./.dev/ini/php/ --with-openssl=$(brew --prefix openssl) --with-iconv=$(brew --prefix libiconv)"
 
 fi

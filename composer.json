@@ -17,6 +17,7 @@
     "symfony/http-kernel": "^8.0"
   },
   "require-dev": {
+    "ext-xdebug": "*",
     "brianium/paratest": "^7.14",
     "dealerdirect/phpcodesniffer-composer-installer": "^1.1",
     "deptrac/deptrac": "^4.2",

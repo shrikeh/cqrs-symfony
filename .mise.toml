@@ -9,13 +9,23 @@ _.file = [
     { path = ".env.local", tools = true }
 ]
 
-[tools]
-node = "lts"
-prettier = "latest"
-"asdf:mise-plugins/asdf-php" = "latest"
+[shell_alias]
+install = "mise run install"
 
 [tool_alias]
 php = "asdf:mise-plugins/asdf-php"
 
+[tools]
+node = "lts"
+prettier = "latest"
+
 [tasks.prettier]
 run = "prettier --write ."
+
+[tasks.install]
+run = [
+  "mise install",
+  "php {{exec(command='which pie')}} install xdebug/xdebug",
+  "pie install-extensions-for-project --auto-install-system-dependencies --auto-install-build-tools --allow-non-interactive-project-install",
+  "composer install"
+]
